@@ -1,0 +1,76 @@
+/* Sidebar container */
+body {
+  margin: 0;
+}
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  display: flex;
+  flex-direction: column;
+  width: 220px;
+  height: 100vh;
+  background-color: #111827;
+  /* dark background */
+  color: #ffffff;
+  padding: 20px;
+  box-sizing: border-box;
+  overflow-y: auto;
+  /* Allow scrolling if sidebar content is long */
+  z-index: 100;
+  /* Ensure sidebar stays on top */
+}
+
+/* Sidebar title */
+.sidebar-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+/* Navigation links */
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sidebar-link {
+  padding: 10px 12px;
+  border-radius: 6px;
+  text-decoration: none;
+  color: #d1d5db;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.sidebar-link:hover {
+  background-color: #1f2933;
+  color: #ffffff;
+}
+
+.sidebar-link.active {
+  background-color: #2563eb;
+  color: #ffffff;
+}
+
+/* Logout button styling */
+.sidebar-logout {
+  margin-top: auto;
+  /* push to bottom */
+  padding: 10px;
+  border-radius: 6px;
+  background-color: #1f2937;
+  color: #fca5a5;
+  border: 1px solid #374151;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.sidebar-logout:hover {
+  background-color: #dc2626;
+  color: #ffffff;
+  border-color: #dc2626;
+}
